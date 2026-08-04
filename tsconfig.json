@@ -10,5 +10,5 @@
     "resolveJsonModule": true,
     "types": ["bun"]
   },
-  "include": ["src", "scripts", "test"]
+  "include": ["src", "scripts", "worker", "test", "types"]
 }
