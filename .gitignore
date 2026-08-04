@@ -1,0 +1,12 @@
+node_modules/
+dist/
+staging/
+downloads/
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store

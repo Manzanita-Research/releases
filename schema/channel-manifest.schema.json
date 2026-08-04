@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://releases.manzanita.dev/schema/channel-manifest.schema.json",
+  "title": "Manzanita release channel manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "product", "channel", "version", "release", "updatedAt"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "product": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,62}$" },
+    "channel": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,62}$" },
+    "version": { "type": "string", "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]{0,127}$" },
+    "release": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "updatedAt": { "type": "string", "format": "date-time" }
+  }
+}
