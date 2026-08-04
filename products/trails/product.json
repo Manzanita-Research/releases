@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "product": "trails",
+  "displayName": "Trails",
+  "bootstrapChannel": "alpha",
+  "artifacts": [
+    "darwin-arm64",
+    "darwin-x64"
+  ]
+}
